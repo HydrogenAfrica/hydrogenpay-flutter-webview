@@ -41,8 +41,7 @@ class PaymentTest extends StatelessWidget {
         amount: "102",
         customerName: "Amos Test",
         mode: "TEST",
-        token:
-            "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX");
+        apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX");
     HydrogenPay.startPayment(context, payload: payload, onSuccess: (_) {
       print(_);
 
