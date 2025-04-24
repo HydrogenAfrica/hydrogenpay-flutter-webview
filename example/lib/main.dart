@@ -38,7 +38,7 @@ class PaymentTest extends StatelessWidget {
         currency: 'NGN',
         email: "test@gmailinator.com",
         description: "Sneakers",
-        amount: "102",
+        amount: "50",
         customerName: "Amos Test",
         apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
         );
