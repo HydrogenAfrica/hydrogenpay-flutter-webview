@@ -1,12 +1,19 @@
+name: Publish to pub.dev
 on:
-  release:
-    types: [created]
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+*'
+permissions:
+  id-token: write
+  contents: read
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - name: Clone repository
         uses: actions/checkout@v4
+      - name: Set up Dart (pub.dev OIDC credentials)
+        uses: dart-lang/setup-dart@v1
       - name: Install Flutter
         uses: subosito/flutter-action@v2
         with:
@@ -14,10 +21,6 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
       - name: Check Publish Warnings
-        run: dart pub publish --dry-run
+        run: flutter pub publish --dry-run
       - name: Publish
-        uses: k-paxian/dart-package-publisher@master
-        with:
-          credentialJson: ${{ secrets.CREDENTIAL_JSON }}
-          flutter: true
-          skipTests: true
+        run: flutter pub publish --force
