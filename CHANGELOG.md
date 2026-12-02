@@ -29,3 +29,6 @@
 
 ## [1.1.2] - 03-09-2025
 * fix SSL validation issue
+
+## [1.1.3] - 02-12-2026
+* Replace API key in example with placeholder
