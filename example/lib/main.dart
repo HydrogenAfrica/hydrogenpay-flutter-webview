@@ -45,7 +45,7 @@ class PaymentTest extends StatelessWidget {
         description: "Sneakers",
         amount: "50",
         customerName: "Amos Test",
-        apiKey: "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+        apiKey: "PK_TEST_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
         // transactionRef: "TRX-${DateTime.now().millisecondsSinceEpoch}-${Random().nextInt(1000)}",
         // metaData: [
         //   MetadataField(
